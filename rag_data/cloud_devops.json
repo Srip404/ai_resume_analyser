@@ -1,0 +1,22 @@
+[
+  {
+    "bullet": "Containerized 20+ applications with Docker and orchestrated deployment on AWS EKS, reducing deployment cycle time from 3 hours to 8 minutes.",
+    "domain": "DevOps / Cloud",
+    "skills": ["docker", "kubernetes", "aws", "eks"]
+  },
+  {
+    "bullet": "Automated multi-region cloud infrastructure provisioning using Terraform and GitHub Actions, eliminating configuration drift across 4 environments.",
+    "domain": "Infrastructure as Code",
+    "skills": ["terraform", "ci/cd", "github actions", "aws"]
+  },
+  {
+    "bullet": "Reduced monthly AWS cloud infrastructure spend by 38% ($120K/yr) by right-sizing compute instances and adopting Spot instances for batch workloads.",
+    "domain": "Cloud FinOps",
+    "skills": ["aws", "cloud", "cost optimization"]
+  },
+  {
+    "bullet": "Implemented comprehensive distributed tracing and metrics with Prometheus, Grafana, and OpenTelemetry, reducing MTTR for production incidents by 55%.",
+    "domain": "Observability",
+    "skills": ["prometheus", "grafana", "opentelemetry"]
+  }
+]

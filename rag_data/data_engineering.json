@@ -1,0 +1,17 @@
+[
+  {
+    "bullet": "Automated mission-critical ETL data pipelines with Apache Airflow and dbt, reducing daily data processing runtimes from 6 hours to 45 minutes.",
+    "domain": "Data Engineering",
+    "skills": ["airflow", "dbt", "etl", "python"]
+  },
+  {
+    "bullet": "Engineered real-time streaming ingestion pipeline using Apache Spark Streaming and Kafka, processing 50K events/second with sub-second latency.",
+    "domain": "Streaming Data",
+    "skills": ["spark", "kafka", "streaming"]
+  },
+  {
+    "bullet": "Architected petabyte-scale data warehouse on Snowflake, optimizing partition pruning and clustering keys to cut monthly query compute cost by 42%.",
+    "domain": "Data Warehousing",
+    "skills": ["snowflake", "sql", "data warehouse"]
+  }
+]

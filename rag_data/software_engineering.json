@@ -1,0 +1,27 @@
+[
+  {
+    "bullet": "Engineered highly scalable asynchronous microservices in Go and Python FastAPI, handling 15M+ daily API requests with 99.99% uptime.",
+    "domain": "Backend Engineering",
+    "skills": ["python", "fastapi", "go", "microservices"]
+  },
+  {
+    "bullet": "Redesigned relational database schema and query indexes in PostgreSQL, reducing 95th-percentile checkout query latency from 850 ms to 45 ms.",
+    "domain": "Database & Systems",
+    "skills": ["postgresql", "sql", "database"]
+  },
+  {
+    "bullet": "Architected distributed caching layer using Redis Cluster, reducing database read load by 60% and absorbing 4x traffic spikes during product launches.",
+    "domain": "Distributed Systems",
+    "skills": ["redis", "caching", "backend"]
+  },
+  {
+    "bullet": "Built an automated A/B testing service in Python that executed 50+ concurrent experiments, identifying features that increased conversion by 14%.",
+    "domain": "Full Stack / Analytics",
+    "skills": ["python", "analytics", "experiments"]
+  },
+  {
+    "bullet": "Refactored monolith into decoupled event-driven services using Apache Kafka and gRPC, cutting cross-team deployment blockers by 75%.",
+    "domain": "System Architecture",
+    "skills": ["kafka", "grpc", "microservices"]
+  }
+]

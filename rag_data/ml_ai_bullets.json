@@ -1,0 +1,42 @@
+[
+  {
+    "bullet": "Architected and fine-tuned a 7B parameter open-source LLM using LoRA and PyTorch, achieving 92.4% accuracy on domain QA while cutting training compute costs by 65%.",
+    "domain": "Machine Learning / GenAI",
+    "skills": ["llm", "fine-tuning", "pytorch", "lora"]
+  },
+  {
+    "bullet": "Designed and deployed an end-to-end RAG system with LangChain and Pinecone, reducing document retrieval latency by 45% and query hallucinations by 30%.",
+    "domain": "Machine Learning / GenAI",
+    "skills": ["rag", "langchain", "pinecone", "python"]
+  },
+  {
+    "bullet": "Built and deployed a real-time fraud detection pipeline using PyTorch and Kafka, reducing false positives by 32% and saving $2M annually.",
+    "domain": "Machine Learning",
+    "skills": ["pytorch", "kafka", "python"]
+  },
+  {
+    "bullet": "Trained a transformer-based NER model on 50K annotated medical records achieving 94.2 F1, outperforming the baseline SpaCy model by 8.5 points.",
+    "domain": "Natural Language Processing",
+    "skills": ["transformers", "nlp", "spacy", "pytorch"]
+  },
+  {
+    "bullet": "Optimized GPU inference latency of BERT-large by 3x using TensorRT and INT8 dynamic quantization, enabling sub-80 ms responses under 500 QPS load.",
+    "domain": "MLOps / Inference",
+    "skills": ["tensorrt", "bert", "gpu", "quantization"]
+  },
+  {
+    "bullet": "Developed a real-time YOLOv8 object detection service in FastAPI and Docker, processing 60 FPS video streams with 98.2% tracking accuracy.",
+    "domain": "Computer Vision",
+    "skills": ["computer vision", "opencv", "docker", "fastapi"]
+  },
+  {
+    "bullet": "Engineered a hybrid recommendation engine using collaborative filtering and FAISS, boosting user session duration by 24% and click-through rate by 18%.",
+    "domain": "Recommendation Systems",
+    "skills": ["faiss", "machine learning", "python"]
+  },
+  {
+    "bullet": "Established automated ML evaluation benchmarks using Weights & Biases and MLflow, shortening model iteration cycles from 2 weeks to 3 days.",
+    "domain": "MLOps",
+    "skills": ["mlflow", "wandb", "mlops"]
+  }
+]
