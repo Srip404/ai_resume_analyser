@@ -149,7 +149,7 @@ flowchart TD
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/your-username/ResumeIQ.git
+git clone https://github.com/Srip404/ResumeIQ.git
 cd ResumeIQ
 ```
 
