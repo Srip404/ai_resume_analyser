@@ -149,8 +149,8 @@ flowchart TD
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/Srip404/ResumeIQ.git
-cd ResumeIQ
+git clone https://github.com/Srip404/ai_resume_analyser.git
+cd ai_resume_analyser
 ```
 
 ### 3. Create & Activate Virtual Environment
